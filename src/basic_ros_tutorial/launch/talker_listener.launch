@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<launch>
+  <!-- 启动C++版本的发布者和订阅者 -->
+  <node pkg="basic_ros_tutorial" type="talker_cpp" name="talker" output="screen"/>
+  <node pkg="basic_ros_tutorial" type="listener_cpp" name="listener" output="screen"/>
+</launch>
+

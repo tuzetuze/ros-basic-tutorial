@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<launch>
+  <!-- 启动服务端节点 -->
+  <node pkg="basic_ros_tutorial" type="add_two_ints_server" name="add_two_ints_server" output="screen"/>
+</launch>
+

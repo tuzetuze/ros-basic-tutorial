@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<launch>
+  <!-- 启动Python版本的发布者和订阅者 -->
+  <node pkg="basic_ros_tutorial" type="talker.py" name="talker_py" output="screen"/>
+  <node pkg="basic_ros_tutorial" type="listener.py" name="listener_py" output="screen"/>
+</launch>
+
